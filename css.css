@@ -1,0 +1,108 @@
+    
+    table{
+        width: 100%;
+    }
+    h2{
+        margin: 0%;
+    }
+
+     .e:hover{
+        
+            transform: translateY(-10px);
+            box-shadow: 0 8px 18px rgb(0, 0, 0);
+        
+     }
+
+    
+
+    .hidrogenio{
+        height: 5%;
+        width: 8vh;
+        border: 3px solid black;
+        text-align: center;
+        background-color: rgba(109, 218, 109, 0.801);
+     }
+
+
+    
+    .laranja{
+        height: 5%;
+        width: 8vh;
+        border: 3px solid black;
+        text-align: center;
+        background-color: rgb(219, 146, 9);
+    }
+    .nao_metal{
+        height: 5%;
+        width: 8vh;
+        border: 3px solid black;
+        text-align: center;
+        background-color: rgba(126, 219, 107, 0.801);
+    }
+    .semimetal{
+        height: 5%;
+        width: 8vh;
+        border: 3px solid black;
+        text-align: center;
+        background-color:rgba(54, 129, 92, 0.801);
+    }
+    .azul_cinza{
+        height: 5%;
+        width: 8vh;
+        border: 3px solid black;
+        text-align: center;
+        background-color:rgba(98, 132, 170, 0.411);
+    }
+    .ciano{
+        height: 5%;
+        width: 8vh;
+        border: 3px solid black;
+        text-align: center;
+        background-color:rgb(131, 206, 209);
+    }
+    .rosa{
+        height: 5%;
+        width: 8vh;
+        border: 3px solid black;
+        text-align: center;
+        background-color:rgb(226, 148, 139)
+    }
+    .amarelo{
+        height: 5%;
+        width: 8vh;
+        border: 3px solid black;
+        text-align: center;
+        background-color:rgb(241, 241, 95);
+    }
+    .azul_escuro{
+        height: 5%;
+        width: 8vh;
+        border: 3px solid black;
+        text-align: center;
+        background-color:rgb(10, 77, 165);
+    }
+    .azul_feio{
+        height: 5%;
+        width: 8vh;
+        border: 3px solid black;
+        text-align: center;
+        background-color:rgb(74, 171, 235);
+    }
+    .rosa_feio{
+        height: 5%;
+        width: 8vh;
+        border: 3px solid black;
+        text-align: center;
+        background-color:rgb(90, 55, 88);
+    }
+    div{
+        text-align: left;
+    }
+.quadrado{width: 20px;height: 20px; margin-left: auto;}
+.quadrado{width: 20px;height: 20px; margin-left: auto;}
+.quadrado{width: 20px;height: 20px; margin-left: auto;}
+.quadrado{width: 20px;height: 20px; margin-left: auto;}
+.quadrado{width: 20px;height: 20px; margin-left: auto;}
+.quadrado{width: 20px;height: 20px; margin-left: auto;}
+.quadrado{width: 20px;height: 20px; margin-left: auto;}
+.quadrado{width: 20px;height: 20px; margin-left: auto;}
